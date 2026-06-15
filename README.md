@@ -7,3 +7,5 @@ Developed a client-side filtering system for 80+ services using category-based t
 Focused on accessibility by adding a skip link, ARIA labels, WCAG AA-compliant color contrast, and full support for `prefers-reduced-motion`.
 
 Designed a reusable design system using CSS custom properties and paired Cormorant Garamond with Figtree for typography. Optimized page performance with image preload hints, Google Maps integration, and careful asset loading.
+
+The github deployed version of the site can be accesed here: <https://selestica.github.io/melikeceyhan-site/>
